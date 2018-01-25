@@ -1,4 +1,4 @@
-Welcome to the pandas- wiki!
+
 比较两段代码的差异：
 *  `**for i in data_14.index**:`
 *       `if data_14.loc[i, 'stkcd'] in list(eosp_14.loc[:, 'stkcd']):`
